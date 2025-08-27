@@ -1,0 +1,101 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Ensure the root elements take full viewport height */
+    width: 100%;
+    /* font-family: 'Times New Roman', Times, serif; */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+}
+h1{
+    text-align: center;
+    padding: 10px 0px;
+}
+
+#left{
+    flex-basis: 23%;
+   
+
+}
+#left h2 {
+    text-align: center;   /* beech me la dega */
+    margin: 0 0 15px 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+#left label{
+     display: block;
+    padding: 5px 0px;
+}
+
+#catlist {
+    padding: 15px;
+    margin: 10px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#catlist label {
+    display: block;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#catlist label:hover {
+    background: #f0f0f0;
+    border-color: #bbb;
+}
+
+#catlist input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.2);
+}
+
+
+
+#right {
+    flex-basis: 75%;
+    display: flex;
+    flex-wrap: wrap;   /* allow multiple rows */
+    gap: 20px;         /* spacing between products */
+}
+
+#right .product {
+    flex: 0 0 30%;     /* har product 30% width lega */
+    box-shadow: 0 0 10px #ccc;
+    margin-bottom: 20px;
+    text-align: center;
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#right .product img {
+    width: 100%;         /* image full card ke andar */
+    height: 200px;       /* fix height */
+    object-fit: cover;   /* image crop ho kar fit ho jayegi */
+    border-radius: 6px;
+}
+
